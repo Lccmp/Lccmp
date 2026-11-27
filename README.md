@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="Hi, I’m LC! @Lccmp。粉色星星、蝴蝶結、蕾絲邊與卡比。" src="./kirby-header.png?v=lc-pink-20261127">
+  <img width="100%" alt="Hi, I’m LC! @Lccmp。粉色星星、蝴蝶結、蕾絲邊與卡比。" src="https://raw.githubusercontent.com/Lccmp/Lccmp/01920f5998c4d350568554f1287fa3c0dec723e2/kirby-header.png">
 </p>
 
 <p align="center">⋆｡°✩　🎀　✩°｡⋆</p>
