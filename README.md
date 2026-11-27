@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="Hi, I’m Astrid! @Lccmp · AI &amp; Computer Vision。粉色波點、星星和卡比。" src="./kirby-header.png">
+  <img width="100%" alt="Hi, I’m LC! @Lccmp。粉色星星、蝴蝶結、蕾絲邊與卡比。" src="./kirby-header.png">
 </p>
 
 <p align="center">⋆｡°✩　🎀　✩°｡⋆</p>
