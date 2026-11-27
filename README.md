@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" alt="Hi, I’m LC! @Lccmp。粉色星星、蝴蝶結、蕾絲邊與卡比。" src="./kirby-header.png">
+  <img width="100%" alt="Hi, I’m LC! @Lccmp。粉色星星、蝴蝶結、蕾絲邊與卡比。" src="./kirby-header.png?v=lc-pink-20261127">
 </p>
 
 <p align="center">⋆｡°✩　🎀　✩°｡⋆</p>
@@ -12,6 +12,10 @@
 
 <p align="center">
   <img width="68%" alt="卡比 25 週年插畫，卡比抱著黃色大星星，身旁有各種造型的卡比和朋友。" src="./kirby-anniversary.png">
+</p>
+
+<p align="center">
+  <img width="160" alt="卡比 GIF 動圖" src="./kirby_1.gif">
 </p>
 
 <p align="center">
